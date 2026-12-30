@@ -12,7 +12,7 @@ Yeni sürüm çıkınca uygulama kendisi indirir ve sağ üstte "Güncelle" dü�
 
 Oyunda item'ın üzerindeyken `Ctrl+Alt+C`, sonra `Ctrl+Alt+X`: Örs öne gelir ve kopyalanan item'ı okur. Uygulama yalnız panodaki metni okur, oyuna tuş ya da tıklama göndermez.
 
-Fiyatlar poe.ninja'dan saatte bir alınır (`data` dalındaki `prices.json`).
+Fiyatlar poe.ninja'dan yarım saatte bir alınır (`data` dalındaki `prices.json`).
 
 ## Kaynaklar
 
